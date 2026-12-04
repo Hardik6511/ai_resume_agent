@@ -1,0 +1,6 @@
+fastapi==0.114.2
+uvicorn[standard]
+groq
+pypdf
+python-dotenv
+pydantic
